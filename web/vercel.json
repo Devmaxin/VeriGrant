@@ -1,0 +1,5 @@
+{
+  "buildCommand": "pnpm exec next build --webpack",
+  "installCommand": "npm install",
+  "framework": "nextjs"
+}
